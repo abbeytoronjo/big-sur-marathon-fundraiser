@@ -1,11 +1,11 @@
 {
   "start_date": "2026-10-01",
-  "miles": 175.25,
-  "runs": 36,
+  "miles": 185.28,
+  "runs": 37,
   "latest_run": {
-    "date": "2026-11-26",
-    "title": "Running (Easy run): 00:49:16h - 8,07 km",
-    "distance": 5.01
+    "date": "2026-11-29",
+    "title": "Running (Easy run): 01:13:20h - 16,14 km",
+    "distance": 10.03
   },
-  "updated": "2026-11-28T22:56:11.278469Z"
+  "updated": "2026-11-29T22:15:56.428646Z"
 }
