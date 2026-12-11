@@ -43,7 +43,10 @@
     "[\"2026-11-30\",4.01]",
     "[\"2026-12-02\",5.01]",
     "[\"2026-12-04\",6.02]",
-    "[\"2026-12-05\",8.02]"
+    "[\"2026-12-05\",8.02]",
+    "[\"2026-12-06\",3.02]",
+    "[\"2026-12-09\",6.18]",
+    "[\"2026-12-10\",4.01]"
   ],
   "added_activities": [
     {
@@ -220,6 +223,21 @@
       "date": "2026-12-04",
       "title": "Running (Easy run): 00:46:54h - 9,69 km",
       "distance": 6.02
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Running (Easy run): 00:31:15h - 6,46 km",
+      "distance": 4.01
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Running (Easy run): 00:49:33h - 9,94 km",
+      "distance": 6.18
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Running (Easy run): 00:22:34h - 4,86 km",
+      "distance": 3.02
     }
   ],
   "baseline_latest_run": {
@@ -229,5 +247,5 @@
   },
   "baseline_source": "RUNALYZE full activity CSV export",
   "baseline_through": "2026-10-14",
-  "updated": "2026-12-10T07:06:43.502980Z"
+  "updated": "2026-12-11T07:47:26.988253Z"
 }
