@@ -58,7 +58,8 @@
     "[\"2026-12-24\",6.02]",
     "[\"2026-12-26\",6.01]",
     "[\"2026-12-27\",5.04]",
-    "[\"2026-12-28\",5.01]"
+    "[\"2026-12-28\",5.01]",
+    "[\"2026-12-29\",5.03]"
   ],
   "added_activities": [
     {
@@ -310,6 +311,11 @@
       "date": "2026-12-27",
       "title": "Running (Easy run): 00:39:07h - 8,11 km",
       "distance": 5.04
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Running (Easy run): 00:37:53h - 8,10 km",
+      "distance": 5.03
     }
   ],
   "baseline_latest_run": {
@@ -319,5 +325,5 @@
   },
   "baseline_source": "RUNALYZE full activity CSV export",
   "baseline_through": "2026-10-14",
-  "updated": "2026-12-29T22:50:17.823581Z"
+  "updated": "2026-12-30T21:40:03.148634Z"
 }
